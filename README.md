@@ -3,7 +3,7 @@
 This is your complete reference for working with Git and GitHub as a team.
 Read it top to bottom once, then use it as a reference while you work.
 
-The actual tasks you need to complete are in `TASKS.md`.
+The actual tasks you need to complete are in [TASKS.md](guides/TASKS.md).
 
 ---
 

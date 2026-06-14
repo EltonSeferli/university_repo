@@ -65,8 +65,8 @@ Go through at least one of these before you begin:
 
 ### How the board moves
 
-- When you start a task → move card to **To Do**
-- When you are actively working → move to **In Progress**
+- When you plan to do a task soon ➔ move card from **Backlog** to **To Do**
+- When you actively start coding ➔ move card to **In Progress**
 - When your PR is open → move to **In Review**
 - When the PR is merged → move to **Done**
 

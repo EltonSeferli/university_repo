@@ -77,7 +77,7 @@ Go through at least one of these before you begin:
 > Do this every time you start a new task.
 
 1. Run `git checkout main`
-2. Run `git pull origin main`
+2. Run `git pull upstream main`
 3. Run `git checkout -b type/short-description`
 
 ### Branch naming pattern
@@ -166,11 +166,12 @@ chore: move images into /assets folder
 
 ## 8. What to Do When a Teammate Merges to Main
 
-> Run this every time before you start working, and whenever you see a new merge on `main`.
+> Run this every time before you start working, and whenever a new PR gets merged into the main repository:
 
-1. Run `git fetch origin`
+
+1. Run `git fetch upstream`
 2. Run `git checkout your-branch-name`
-3. Run `git rebase origin/main`
+3. Run `git rebase upstream/main`
 4. If there are no conflicts, run `git push --force-with-lease`
 5. If there are conflicts, continue to the next section.
 
@@ -204,9 +205,9 @@ your teammate's version of the line
 ## Quick Reference
 
 ```bash
-# Start a new task
+# Start a new task (Always pull from upstream)
 git checkout main
-git pull origin main
+git pull upstream main
 git checkout -b feat/your-task
 
 # Save your work
@@ -214,12 +215,12 @@ git status
 git add .
 git commit -m "feat(scope): description"
 
-# Push
+# Push to your personal origin fork
 git push -u origin feat/your-task
 
 # Sync with main
-git fetch origin
-git rebase origin/main
+git fetch upstream
+git rebase upstream/main
 
 # Something went wrong
 git rebase --abort

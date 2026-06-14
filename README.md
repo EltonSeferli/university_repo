@@ -26,9 +26,9 @@ Go through at least one of these before you begin:
 2. Click **Fork** in the top-right corner.
 3. Select your personal account as the destination.
 4. Open your terminal.
-5. Run `git clone https://github.com/YOUR_USERNAME/REPO_NAME.git`
+5. Run `git clone https://github.com/YOUR_USERNAME/REPO_NAME.git`  *(Replace with your actual fork URL)*
 6. Run `cd REPO_NAME`
-7. Run `git remote add upstream https://github.com/ORIGINAL_OWNER/REPO_NAME.git`
+7. Run `git remote add upstream https://github.com/ORIGINAL_OWNER/REPO_NAME.git` *(Replace with the original main repository URL)*
 8. Run `git remote -v` — confirm you see both `origin` and `upstream`.
 
 > `origin` points to your fork. `upstream` points to the original repo.

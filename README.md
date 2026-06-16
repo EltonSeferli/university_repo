@@ -1,5 +1,4 @@
-# This paraghraph has changed.
-
+# PERSON A and PERSON B
 
 This is your complete reference for working with Git and GitHub as a team.
 Read it top to bottom once, then use it as a reference while you work.
@@ -87,15 +86,16 @@ Go through at least one of these before you begin:
 type/short-description
 ```
 
-| Type | When to use |
-|------|-------------|
-| `feat` | Adding something new |
-| `fix` | Fixing a bug or mistake |
-| `docs` | Documentation only |
+| Type       | When to use                            |
+| ---------- | -------------------------------------- |
+| `feat`     | Adding something new                   |
+| `fix`      | Fixing a bug or mistake                |
+| `docs`     | Documentation only                     |
 | `refactor` | Restructuring without changing content |
-| `chore` | Config, structure, tooling |
+| `chore`    | Config, structure, tooling             |
 
 **Good examples:**
+
 ```
 feat/add-deployment-guide
 fix/broken-links-in-intro
@@ -118,6 +118,7 @@ type(scope): short description
 - `short description` — lowercase, present tense, no period at the end
 
 **Good examples:**
+
 ```
 feat(readme): add branching section with examples
 fix(tasks): correct broken link in task 3

@@ -1,4 +1,5 @@
-# 🧑‍💻 GitHub Collaboration Guide
+# This paraghraph has changed.
+
 
 This is your complete reference for working with Git and GitHub as a team.
 Read it top to bottom once, then use it as a reference while you work.
